@@ -1,5 +1,5 @@
 const configuredApiUrl = new URL(
-  import.meta.env.VITE_API_URL ?? "https://shopsmart-backend2-1.onrender.com",
+  import.meta.env.VITE_API_URL ?? "https://shopsmart-backend2-1.onrender.com/api",
 );
 const localHosts = new Set(["127.0.0.1", "localhost"]);
 
